@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUSTY ROADS</title>
+<style>
+  /* Pagina minimale: il canvas viene scalato per riempire la finestra mantenendo il rapporto 16:9 */
+  html, body { margin:0; height:100%; background:#120c07; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center; }
+  canvas {
+    width:min(100vw, calc(100vh * 960 / 540));
+    height:min(100vh, calc(100vw * 540 / 960));
+    background:#000; image-rendering:auto; outline:none; cursor:default;
+    box-shadow:0 0 40px rgba(0,0,0,.8);
+  }
+  noscript { color:#f5deb3; font:20px Georgia, serif; }
+</style>
+</head>
+<body>
+  <canvas id="game" width="960" height="540" tabindex="0"></canvas>
+  <noscript>Abilita JavaScript per giocare a DUSTY ROADS.</noscript>
+  <script src="game.js"></script>
+</body>
+</html>
